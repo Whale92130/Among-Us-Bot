@@ -1,0 +1,14 @@
+*.class
+/target/
+.idea
+.settings
+!pom.xml
+src/main/java/org.jointheleague.Launcher.java
+.classpath
+.project
+.travis.yml
+run.sh
+appspec.yml
+/.gradle/
+.gradle/
+build/
